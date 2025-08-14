@@ -1,0 +1,24 @@
++--------------------------------------------------+
+|                  [App Logo]                      |
+|                                                  |
+|              Welcome to ToDoDoo                  |
+|                                                  |
+|  [ Button: Continue with Google ]                |
+|  [ Button: Continue with Apple ]                 |
+|  [ Button: Continue with X ]                     |
+|                                                  |
+|  ---------------- OR ----------------            |
+|                                                  |
+|  Label: Email                                    |
+|  [______________________________]                |
+|                                                  |
+|  Label: Password                                 |
+|  [______________________________]  [Show/Hide]   |
+|                                                  |
+|  [ ] Remember me                                 |
+|  [Link: Forgot password?]                        |
+|                                                  |
+|  [ Button: Sign In ]                             |
+|                                                  |
+|  Don't have an account? [Sign up]                |
++--------------------------------------------------+
